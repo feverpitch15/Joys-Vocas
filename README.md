@@ -37,3 +37,4 @@ Worksheet photos named `IMG_*.JPG`, `IMG_*.jpg`, or `IMG_*.jpeg` directly inside
 - **Week 5 (Test Week 6)**: take a look, brave, greedy, believe, radish, hurt, decide, liar, attach, interest
 - **Unit 4-7**: thin, gross, wild, liver, toad, rainforest, shrub, creek, sorts, promise
 - **Unit 4-8**: in tears, tough, sturdy, sickly, hut, improve, furious, delicate, heap, voice
+- **Review Test (10 Words)**: simple, centimeter, tube, wear, villain, wisdom, gross, shrub, creek, promise
