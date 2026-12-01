@@ -38,3 +38,4 @@ Worksheet photos named `IMG_*.JPG`, `IMG_*.jpg`, or `IMG_*.jpeg` directly inside
 - **Unit 4-7**: thin, gross, wild, liver, toad, rainforest, shrub, creek, sorts, promise
 - **Unit 4-8**: in tears, tough, sturdy, sickly, hut, improve, furious, delicate, heap, voice
 - **Review Test (10 Words)**: simple, centimeter, tube, wear, villain, wisdom, gross, shrub, creek, promise
+- **Week 7 (Test Week 8)**: starry, image, group, local, complete, waste, guilty, clear, health, tricky
