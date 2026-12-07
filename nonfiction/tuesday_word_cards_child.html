@@ -118,6 +118,58 @@
       background: #dce6df;
     }
 
+    .set-switcher {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .set-tab {
+      min-height: 46px;
+      padding: 8px 14px;
+      border: 2px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    .set-tab.is-active[data-set="a"] {
+      border-color: var(--teal);
+      background: #e6f4f1;
+      color: var(--teal);
+    }
+
+    .set-tab.is-active[data-set="b"] {
+      border-color: var(--coral);
+      background: #fdf0ec;
+      color: #b94a31;
+    }
+
+    .exam-tip {
+      margin: 0 0 14px;
+      padding: 9px 14px;
+      border-left: 4px solid var(--teal);
+      border-radius: 6px;
+      background: #eaf3f0;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .exam-tip.is-set-b {
+      border-left-color: var(--coral);
+      background: #fcf1ed;
+    }
+
+    .hint-section[hidden] { display: none; }
+
     progress {
       display: block;
       width: 100%;
@@ -149,7 +201,7 @@
       justify-self: center;
       border: 1px solid var(--line);
       border-radius: 8px;
-      background-image: url("images/Gemini_Generated_Image_ubono3ubono3ubon.png?v=20261201_w7v2");
+      background-image: url("images/review_set_a.png?v=20261207_ab");
       background-repeat: no-repeat;
       background-size: 500% 200%;
     }
@@ -329,7 +381,7 @@
   <main>
     <header>
       <div>
-        <p class="eyebrow">Nonfiction · Week 7 (Test Week 8)</p>
+        <p class="eyebrow" id="eyebrow">Nonfiction · Review Test (Section A)</p>
         <h1>Word Practice</h1>
       </div>
       <div class="header-actions">
@@ -345,17 +397,24 @@
       </div>
     </header>
 
+    <div class="set-switcher" role="tablist" aria-label="Review test sections">
+      <button class="set-tab is-active" id="tab-set-a" data-set="a" type="button" role="tab" aria-selected="true" lang="ko">Section A · 뜻 연결 (10)</button>
+      <button class="set-tab" id="tab-set-b" data-set="b" type="button" role="tab" aria-selected="false" lang="ko">Section B · 빈칸 &amp; 변형 (10)</button>
+    </div>
+
+    <p class="exam-tip" id="exam-tip" lang="ko">Section A (뜻 연결) · 영영 뜻과 단어를 연결하고 철자(Spelling)를 정확히 확인해 보세요!</p>
+
     <div class="progress-track">
       <progress id="progress" value="1" max="10" aria-label="Word progress">1 of 10</progress>
     </div>
 
-    <section class="word-panel" aria-live="polite">
+    <section class="word-panel" id="word-panel" aria-live="polite">
       <div class="scene" id="scene" role="img" aria-label="Vocabulary illustration"></div>
       <div class="word-copy">
         <div class="word-meta">
-          <h2 id="word">starry</h2>
+          <h2 id="word">huge</h2>
           <span class="part" id="part">adjective</span>
-          <button class="pronounce-button" id="pronounce-button" type="button" aria-label="Hear pronunciation for starry" title="Hear pronunciation">
+          <button class="pronounce-button" id="pronounce-button" type="button" aria-label="Hear pronunciation for huge" title="Hear pronunciation">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
           </button>
         </div>
@@ -378,6 +437,10 @@
             <button class="hint-button" id="example-button" type="button" aria-expanded="false" aria-controls="example-answer"><span>Example</span></button>
             <p class="answer-text hint-answer" id="example-answer" aria-hidden="true"></p>
           </section>
+          <section class="hint-section" id="forms-section" hidden>
+            <button class="hint-button" id="forms-button" type="button" aria-expanded="false" aria-controls="forms-answer"><span>Word forms (복수형 · 동사 변형)</span></button>
+            <p class="answer-text hint-answer" id="forms-answer" aria-hidden="true" lang="ko"></p>
+          </section>
         </div>
       </div>
     </section>
@@ -389,89 +452,203 @@
   </main>
 
   <script>
-                            const words = [
-      {
-            "word": "starry",
+    const wordSets = {
+      a: {
+        label: "Nonfiction · Review Test (Section A)",
+        tip: "Section A (뜻 연결) · 영영 뜻과 단어를 연결하고 철자(Spelling)를 정확히 확인해 보세요!",
+        imageFile: "images/review_set_a.png",
+        words: [
+          {
+            "word": "huge",
             "part": "adjective",
-            "book": "covered in stars",
-            "simple": "Starry describes a dark night sky that is full of twinkling, bright stars.",
-            "example": "They lay on the grass, gazing up at the starry night sky.",
-            "image": "Two happy children lying on green grass gazing up at a deep blue starry night sky"
-      },
-      {
-            "word": "image",
+            "book": "Very big.",
+            "simple": "Huge means extremely big, tall, or gigantic!",
+            "example": "The huge old oak tree in the park was taller than a house!",
+            "image": "A huge oak tree taller than a house"
+          },
+          {
+            "word": "paradise",
             "part": "noun",
-            "book": "a picture",
-            "simple": "An image is a picture or photograph of a person, place, or beautiful scene.",
-            "example": "The photographer captured a beautiful image of the sunset over the mountains.",
-            "image": "A photographer holding up a colorful picture of a glowing sunset over mountains"
-      },
-      {
-            "word": "group",
-            "part": "noun",
-            "book": "many people or things put together",
-            "simple": "A group is a number of people or things gathered together in one place.",
-            "example": "A group of friends were at the park for a picnic and some outdoor games.",
-            "image": "A cheerful group of five friends gathered together on a picnic blanket in a sunny park"
-      },
-      {
-            "word": "local",
+            "book": "a beautiful, perfect place",
+            "simple": "A paradise is a wonderful, peaceful place where everything is beautiful and perfect.",
+            "example": "The beautiful island was a paradise with its white sandy beaches and incredible, blue water.",
+            "image": "A child relaxing happily on a hammock on a paradise island with jumping dolphins"
+          },
+          {
+            "word": "simple",
             "part": "adjective",
-            "book": "near to you",
-            "simple": "Local describes a place, shop, or neighborhood that is right near where you live.",
-            "example": "The local bakery is famous for its delicious homemade pies. Everyone in the city goes there.",
-            "image": "A child outside their house pointing to a nearby local shop and park circled together near home, with distant skyscrapers far away"
-      },
-      {
-            "word": "complete",
-            "part": "adjective",
-            "book": "having all the parts; whole",
-            "simple": "Complete means totally finished with every single piece in place and nothing missing.",
-            "example": "She spent hours trying to finish the jigsaw puzzle. Seeing the complete puzzle made her feel happy.",
-            "image": "A smiling girl snapping the very last piece into a completely finished colorful jigsaw puzzle"
-      },
-      {
-            "word": "waste",
+            "book": "easily understood or done; not hard",
+            "simple": "Simple means very easy to draw, do, or understand without being difficult.",
+            "example": "She drew a simple stick-man on the paper, it was really easy to draw.",
+            "image": "A smiling child drawing a cute simple stick-man on a sketchbook with just a circle and lines"
+          },
+          {
+            "word": "obey",
             "part": "verb",
-            "book": "to use too much of something",
-            "simple": "To waste means to throw away or use up too much of something valuable like food or water without needing it.",
-            "example": "It's important not to waste food if you want to help protect the environment.",
-            "image": "Good untouched food being scraped into an overflowing trash bin next to a running faucet"
-      },
-      {
-            "word": "guilty",
-            "part": "adjective",
-            "book": "to feel bad about something",
-            "simple": "Guilty describes feeling sorry and bad inside when you made a mistake or forgot something important.",
-            "example": "He felt guilty about forgetting his best friend's birthday. He planned to make it up to her.",
-            "image": "A boy standing nervously with hands behind his back and a gray cloud overhead, feeling guilty next to a broken flower vase"
-      },
-      {
-            "word": "clear",
-            "part": "adjective",
-            "book": "being bright and easy to see",
-            "simple": "Clear means bright, spotless, and super easy to see through without clouds or fog.",
-            "example": "On a clear day, you can see for miles from the top of the hill.",
-            "image": "A split scene comparing a foggy gray blurred hill on the left with a crystal-clear bright blue sky and vivid river and mountains on the right"
-      },
-      {
-            "word": "health",
+            "book": "to do what you are told; to follow the rules",
+            "simple": "To obey means to listen carefully and gladly do what your parents, teachers, or rules ask you to do.",
+            "example": "The children were taught to obey their parents' rules and do what they were asked.",
+            "image": "Two cheerful children listening to their smiling mother and neatly putting toys into a wooden toy box"
+          },
+          {
+            "word": "wisdom",
             "part": "noun",
-            "book": "the state of being well and not sick or hurt",
-            "simple": "Health is how strong, energetic, and well your body feels when you eat well and exercise.",
-            "example": "Exercise and a balanced diet are important if you want good health.",
-            "image": "A split contrast showing a tired sick child on the left and a strong, radiant healthy child flexing with a glowing green heart, apple, and water on the right"
-      },
-      {
-            "word": "tricky",
+            "book": "good ideas and smart thoughts",
+            "simple": "Wisdom means having great knowledge and good judgment to make smart, kind choices.",
+            "example": "His years of experience of ruling his country gave the king great wisdom, which he used to rule wisely and kindly.",
+            "image": "A kind elderly storybook king wearing a crown holding an open ancient wisdom book with a gentle smile"
+          },
+          {
+            "word": "cocoon",
+            "part": "noun",
+            "book": "A silky shell made by insects when they change shape.",
+            "simple": "A cocoon is a soft, silky home where a caterpillar sleeps and turns into a butterfly.",
+            "example": "Inside the cocoon, the caterpillar changes, ready to be a butterfly.",
+            "image": "A silky cocoon hanging from a branch"
+          },
+          {
+            "word": "mall",
+            "part": "noun",
+            "book": "a building with lots of stores",
+            "simple": "A mall is a big indoor shopping center filled with clothes shops, toy stores, and restaurants.",
+            "example": "We visited the mall to shop for new clothes and enjoy a meal at the food court.",
+            "image": "A happy family walking in a bright modern shopping mall with escalators and colorful stores"
+          },
+          {
+            "word": "fantastic",
             "part": "adjective",
-            "book": "hard to do",
-            "simple": "Tricky describes something clever, difficult, or challenging that takes careful thinking to solve.",
-            "example": "The puzzle was tricky, but she enjoyed the challenge. Difficult puzzles are fun!",
-            "image": "A determined girl with a sweat drop concentrating hard on a complicated 3D wooden labyrinth maze and tangled cords with a knotted thought cloud above"
+            "book": "Very good, great.",
+            "simple": "Fantastic means really wonderful, great, and exciting!",
+            "example": "The amazing performance at the concert last night was absolutely fantastic!",
+            "image": "A fantastic concert performance with cheering audience"
+          },
+          {
+            "word": "chase",
+            "part": "verb",
+            "book": "to run after someone or something",
+            "simple": "To chase means to run quickly after someone or a bouncing ball to catch it.",
+            "example": "The dog loves to chase after the ball in the park during our evening walks.",
+            "image": "An energetic happy fluffy dog running fast across a green lawn chasing a bouncing tennis ball"
+          },
+          {
+            "word": "toad",
+            "part": "noun",
+            "book": "an animal like a frog",
+            "simple": "A toad is a bumpy creature like a frog that sits by a pond and catches bugs with a fast sticky tongue.",
+            "example": "The tiny toad sat on a rock by the pond. It caught flies with its long, sticky tongue.",
+            "image": "A bumpy cute toad sitting on a pond rock catching a fly with its long pink sticky tongue"
+          }
+        ]
+      },
+      b: {
+        label: "Nonfiction · Review Test (Section B)",
+        tip: "Section B (빈칸 채우기) · 품사와 문맥을 보고 복수형(-s)이나 동사 변형(-ed, -ing 등)이 필요한지 확인해요!",
+        imageFile: "images/review_set_b.png",
+        words: [
+          {
+            "word": "scrub",
+            "part": "verb",
+            "book": "to roughly clean something",
+            "simple": "To scrub means to rub something really hard with a brush or sponge to make it clean.",
+            "example": "He had to scrub the stubborn stain on the carpet multiple times to remove it completely.",
+            "forms": "scrubs · scrubbed · scrubbing (주의! b를 한 번 더 써서 scrubbed / scrubbing)",
+            "image": "A boy scrubbing a stubborn stain on the floor until clean"
+          },
+          {
+            "word": "hide",
+            "part": "verb",
+            "book": "put or keep out of sight",
+            "simple": "To hide means to put something or yourself in a secret place where nobody can see it.",
+            "example": "She decided to hide her secret diary under her bed. She hoped no one would find it there.",
+            "forms": "hides · hid · hiding (주의! 불규칙 과거형 hid, e를 빼고 hiding)",
+            "image": "A child carefully sliding a secret locked diary under the bed and smiling shh"
+          },
+          {
+            "word": "creek",
+            "part": "noun",
+            "book": "a small stream or brook",
+            "simple": "A creek is a clear, shallow stream or little brook of fresh water flowing in nature.",
+            "example": "The children played by the creek, skipping stones and searching for fish in the small river.",
+            "forms": "단수: a creek · 복수: creeks (여러 개일 때 -s)",
+            "image": "Two happy children skipping stones across a clear shallow creek where little fish swim"
+          },
+          {
+            "word": "tube",
+            "part": "noun",
+            "book": "a long, hollow cylinder",
+            "simple": "A tube is a long round hollow container that you can squeeze toothpaste or paint out of.",
+            "example": "He squeezed toothpaste from the tube onto his toothbrush.",
+            "forms": "단수: a tube · 복수: tubes (여러 개일 때 -s)",
+            "image": "A child gently squeezing fresh toothpaste out of a flexible tube onto a toothbrush"
+          },
+          {
+            "word": "tale",
+            "part": "noun",
+            "book": "An old story.",
+            "simple": "A tale is an exciting old story or fairy tale.",
+            "example": "The boy's mother read him a bedtime tale to help him sleep.",
+            "forms": "단수: a tale · 복수: tales (여러 이야기일 때 -s)",
+            "image": "Reading a bedtime storybook tale"
+          },
+          {
+            "word": "villain",
+            "part": "noun",
+            "book": "a bad person",
+            "simple": "A villain is a bad, evil character in stories and comic books who causes trouble for heroes.",
+            "example": "The hero fought the evil villain bravely and saved the city!",
+            "forms": "단수: a villain · 복수: villains (여러 명일 때 -s)",
+            "image": "A sneaky cartoon super-villain in a dark cape facing off against a brave kid superhero"
+          },
+          {
+            "word": "promise",
+            "part": "verb",
+            "book": "to say you will do something",
+            "simple": "To promise means to give your word and say for sure that you will do something important.",
+            "example": "She promised to always be there for her best friend, no matter what challenges they faced together.",
+            "forms": "promises · promised · promising (주의! e를 빼고 promising)",
+            "image": "Two smiling best friends locking pinky fingers in a warm pinky promise with glowing light"
+          },
+          {
+            "word": "invent",
+            "part": "verb",
+            "book": "to make something new",
+            "simple": "To invent means to create or design something new that has never existed before.",
+            "example": "The scientist worked tirelessly in his lab to invent a new medicine.",
+            "forms": "invents · invented · inventing (규칙 변형)",
+            "image": "A young child inventor proudly showing a friendly toy robot"
+          },
+          {
+            "word": "sparkly",
+            "part": "adjective",
+            "book": "Shiny and reflecting light.",
+            "simple": "Sparkly means shining brightly with flashing glimmers of light!",
+            "example": "The diamond necklace she wore to the party was sparkly and beautiful.",
+            "forms": "형용사 (명사를 꾸며요 · 복수형/동사 변형 없음, 예: a sparkly dress)",
+            "image": "A sparkly glittering diamond necklace"
+          },
+          {
+            "word": "sail",
+            "part": "verb",
+            "book": "To travel in a boat.",
+            "simple": "To sail means to travel across the water on a boat with the wind.",
+            "example": "They got onto the boat, ready to sail away to distant islands.",
+            "forms": "sails · sailed · sailing (규칙 변형)",
+            "image": "A sailboat sailing smoothly across glittering ocean waves"
+          }
+        ]
       }
-];
+    };
 
+    const urlParams = new URLSearchParams(window.location.search);
+    const cacheKey = urlParams.get("v") || "20261207_ab";
+    let currentSet = urlParams.get("set") === "b" ? "b" : "a";
+    let words = wordSets[currentSet].words;
+
+    const eyebrowElement = document.getElementById("eyebrow");
+    const examTipElement = document.getElementById("exam-tip");
+    const wordPanel = document.getElementById("word-panel");
+    const tabSetA = document.getElementById("tab-set-a");
+    const tabSetB = document.getElementById("tab-set-b");
     const scene = document.getElementById("scene");
     const wordElement = document.getElementById("word");
     const partElement = document.getElementById("part");
@@ -479,13 +656,40 @@
     const meaningPronounceButton = document.getElementById("meaning-pronounce-button");
     const simpleButton = document.getElementById("simple-button");
     const exampleButton = document.getElementById("example-button");
+    const formsSection = document.getElementById("forms-section");
+    const formsButton = document.getElementById("forms-button");
     const simpleAnswer = document.getElementById("simple-answer");
     const exampleAnswer = document.getElementById("example-answer");
+    const formsAnswer = document.getElementById("forms-answer");
     const previousButton = document.getElementById("previous-button");
     const nextButton = document.getElementById("next-button");
     const counter = document.getElementById("counter");
     const progress = document.getElementById("progress");
     let currentIndex = 0;
+
+    function selectSet(setKey) {
+      currentSet = setKey === "b" ? "b" : "a";
+      const setData = wordSets[currentSet];
+      words = setData.words;
+      currentIndex = 0;
+
+      eyebrowElement.textContent = setData.label;
+      examTipElement.textContent = setData.tip;
+      examTipElement.classList.toggle("is-set-b", currentSet === "b");
+      wordPanel.style.borderTopColor = currentSet === "b" ? "var(--coral)" : "var(--teal)";
+      scene.style.backgroundImage = `url("${setData.imageFile}?v=${cacheKey}")`;
+
+      tabSetA.classList.toggle("is-active", currentSet === "a");
+      tabSetA.setAttribute("aria-selected", String(currentSet === "a"));
+      tabSetB.classList.toggle("is-active", currentSet === "b");
+      tabSetB.setAttribute("aria-selected", String(currentSet === "b"));
+
+      const url = new URL(window.location.href);
+      url.searchParams.set("set", currentSet);
+      window.history.replaceState({}, "", url.toString());
+
+      showWord();
+    }
 
     function showWord() {
       const item = words[currentIndex];
@@ -502,6 +706,13 @@
       document.getElementById("book-meaning").textContent = item.book;
       simpleAnswer.textContent = item.simple;
       exampleAnswer.textContent = item.example;
+      if (item.forms) {
+        formsSection.hidden = false;
+        formsAnswer.textContent = item.forms;
+      } else {
+        formsSection.hidden = true;
+        formsAnswer.textContent = "";
+      }
       resetHints();
       counter.textContent = `${String(currentIndex + 1).padStart(2, "0")} / ${words.length}`;
       progress.value = currentIndex + 1;
@@ -546,15 +757,18 @@
     }
 
     function resetHints() {
-      for (const [button, answer] of [[simpleButton, simpleAnswer], [exampleButton, exampleAnswer]]) {
+      for (const [button, answer] of [[simpleButton, simpleAnswer], [exampleButton, exampleAnswer], [formsButton, formsAnswer]]) {
         button.setAttribute("aria-expanded", "false");
         answer.classList.remove("is-visible");
         answer.setAttribute("aria-hidden", "true");
       }
     }
 
+    tabSetA.addEventListener("click", () => selectSet("a"));
+    tabSetB.addEventListener("click", () => selectSet("b"));
     simpleButton.addEventListener("click", () => toggleHint(simpleButton, simpleAnswer));
     exampleButton.addEventListener("click", () => toggleHint(exampleButton, exampleAnswer));
+    formsButton.addEventListener("click", () => toggleHint(formsButton, formsAnswer));
 
     previousButton.addEventListener("click", () => {
       if (currentIndex > 0) {
@@ -582,15 +796,12 @@
 
     function hardRefresh() {
       const url = new URL(window.location.href);
+      url.searchParams.set("set", currentSet);
       url.searchParams.set("v", Date.now());
       window.location.replace(url.toString());
     }
 
-    const urlParams = new URLSearchParams(window.location.search);
-    const cacheKey = urlParams.get("v") || "20261201_w7v2";
-    scene.style.backgroundImage = `url("images/Gemini_Generated_Image_ubono3ubono3ubon.png?v=${cacheKey}")`;
-
-    showWord();
+    selectSet(currentSet);
   </script>
 </body>
 </html>
