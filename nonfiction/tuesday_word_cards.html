@@ -6,7 +6,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>Nonfiction Vocabulary Cards | Review Test (Section A &amp; B)</title>
+  <title>Nonfiction Vocabulary Cards | Friday Review Test</title>
   <style>
     :root {
       color-scheme: light;
@@ -113,81 +113,6 @@
       gap: 14px;
     }
 
-    .filter-bar {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin: 0 0 18px;
-    }
-
-    .filter-btn {
-      min-height: 38px;
-      padding: 6px 15px;
-      border: 1.5px solid var(--line);
-      border-radius: 20px;
-      background: #fff;
-      color: var(--muted);
-      font: inherit;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .filter-btn.is-active {
-      border-color: var(--teal);
-      background: #e6f4f1;
-      color: var(--teal);
-    }
-
-    .filter-btn.is-active[data-filter="b"] {
-      border-color: var(--coral);
-      background: #fdf0ec;
-      color: #b94a31;
-    }
-
-    .deck-group {
-      margin-bottom: 28px;
-    }
-
-    .deck-group[hidden] { display: none; }
-
-    .section-banner {
-      margin: 0 0 12px;
-      padding: 10px 14px;
-      border-left: 4px solid var(--teal);
-      border-radius: 6px;
-      background: #eaf3f0;
-    }
-
-    .section-banner.is-b {
-      border-left-color: var(--coral);
-      background: #fcf1ed;
-    }
-
-    .section-banner h2 {
-      margin: 0;
-      font-size: 18px;
-      font-family: Georgia, "Times New Roman", serif;
-    }
-
-    .section-banner p {
-      margin: 3px 0 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .forms-box {
-      padding: 5px 9px;
-      border-radius: 4px;
-      background: #fdf5f2;
-      border-left: 3px solid var(--coral);
-      color: #6a2f21;
-      font-size: 12px;
-      font-weight: 600;
-    }
-
     .card {
       overflow: hidden;
       border: 1px solid var(--line);
@@ -223,13 +148,9 @@
       flex: 0 0 96px;
       border: 1px solid var(--line);
       border-radius: 8px;
-      background-image: url("images/review_set_a.png?v=20261207_ab");
+      background-image: url("images/Gemini_Generated_Image_ubono3ubono3ubon.png?v=20261208_fri");
       background-repeat: no-repeat;
       background-size: 500% 200%;
-    }
-
-    .deck-b .picture {
-      background-image: url("images/review_set_b.png?v=20261207_ab");
     }
 
     .picture svg { display: none; }
@@ -290,12 +211,6 @@
       body { background: #fff; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
       main { max-width: none; padding: 0; }
       header { margin-bottom: 10px; padding-bottom: 9px; }
-      .filter-bar, .header-actions { display: none; }
-      #section-b.has-a-visible { break-before: page; }
-      .section-banner { margin-bottom: 8px; padding: 6px 10px; }
-      .section-banner h2 { font-size: 14px; }
-      .section-banner p { font-size: 10px; }
-      .forms-box { padding: 3px 6px; font-size: 9px; line-height: 1.25; }
       h1 { font-size: 22px; }
       .tip { font-size: 10px; }
       .deck { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
@@ -317,7 +232,7 @@
     <header>
       <div>
         <h1>Nonfiction Vocabulary</h1>
-        <p class="unit">Review Test (2 Sets · 20 Words) · Section A (Match Meanings) &amp; Section B (Fill in the Blanks)</p>
+        <p class="unit">Friday Review Test · 10 Selected Vocabulary Review · Explain each word in your own English.</p>
       </div>
       <div class="header-actions">
         <a class="nav-btn home-btn" href="../index.html" title="메인 홈으로 이동" aria-label="홈으로">
@@ -328,223 +243,102 @@
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 2v6h-6M3 12a9 9 0 0 1 15-6.7L21 8M3 22v-6h6M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
           <span>새로고침</span>
         </button>
-        <p class="tip" lang="ko">Section A는 뜻 연결·철자, Section B는 품사·복수형·동사 변형을 함께 점검해 주세요.</p>
+        <p class="tip" lang="ko">품사와 교과서 뜻을 확인하고, 쉬운 영어로 뜻을 설명해 보세요.</p>
       </div>
     </header>
 
-    <div class="filter-bar" role="tablist" aria-label="Filter vocabulary sections">
-      <button class="filter-btn is-active" type="button" data-filter="all" lang="ko">전체 보기 (20단어)</button>
-      <button class="filter-btn" type="button" data-filter="a" lang="ko">Section A · 뜻 연결 (10단어)</button>
-      <button class="filter-btn" type="button" data-filter="b" lang="ko">Section B · 빈칸 &amp; 변형 (10단어)</button>
-    </div>
-
-    <div class="deck-group" id="section-a">
-      <div class="section-banner" lang="ko">
-        <h2>Section A · Match Words to Meanings (10 Words)</h2>
-        <p>시험 가이드: 영영 뜻(Meaning)과 단어를 정확히 연결하고, 스펠링(철자) 실수가 없도록 꼼꼼히 확인하세요!</p>
-      </div>
-      <section class="deck deck-a" aria-label="Section A ten vocabulary cards">
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>huge</h2><span class="part">adjective</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>Very big.</p></div>
-            <div class="field"><h3>In simple words</h3><p>Huge means extremely big, tall, or gigantic!</p></div>
-            <div class="field"><h3>Example</h3><p>The huge old oak tree in the park was taller than a house!</p></div>
-            <div class="parent" lang="ko"><strong>거대한, 엄청나게 큰</strong> : 집보다 훨씬 더 거대한 오크나무처럼 그냥 큰(big) 것을 넘어 엄청나게 거대한 상태입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>paradise</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>a beautiful, perfect place</p></div>
-            <div class="field"><h3>In simple words</h3><p>A paradise is a wonderful, peaceful place where everything is beautiful and perfect.</p></div>
-            <div class="field"><h3>Example</h3><p>The beautiful island was a paradise with its white sandy beaches and incredible, blue water.</p></div>
-            <div class="parent" lang="ko"><strong>낙원, 파라다이스</strong> : 해먹에 누워 주스를 마시고 돌고래가 뛰노는 것처럼 아름답고 완벽한 최고의 장소입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>simple</h2><span class="part">adjective</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>easily understood or done; not hard</p></div>
-            <div class="field"><h3>In simple words</h3><p>Simple means very easy to draw, do, or understand without being difficult.</p></div>
-            <div class="field"><h3>Example</h3><p>She drew a simple stick-man on the paper, it was really easy to draw.</p></div>
-            <div class="parent" lang="ko"><strong>간단한, 단순한</strong> : 복잡하지 않고 동그라미와 직선 몇 개로 졸라맨(스틱맨)을 쉽게 그리듯 아주 쉬운 상태입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>obey</h2><span class="part">verb</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>to do what you are told; to follow the rules</p></div>
-            <div class="field"><h3>In simple words</h3><p>To obey means to listen carefully and gladly do what your parents, teachers, or rules ask you to do.</p></div>
-            <div class="field"><h3>Example</h3><p>The children were taught to obey their parents' rules and do what they were asked.</p></div>
-            <div class="parent" lang="ko"><strong>따르다, 복종하다, 지키다</strong> : 부모님이나 선생님의 말씀과 규칙을 잘 듣고 시키는 대로 기쁘게 행동하는 것입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>wisdom</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>good ideas and smart thoughts</p></div>
-            <div class="field"><h3>In simple words</h3><p>Wisdom means having great knowledge and good judgment to make smart, kind choices.</p></div>
-            <div class="field"><h3>Example</h3><p>His years of experience of ruling his country gave the king great wisdom, which he used to rule wisely and kindly.</p></div>
-            <div class="parent" lang="ko"><strong>지혜, 현명함</strong> : 수많은 경험을 통해 얻은 깊은 생각과 현명한 판단력으로 올바른 결정을 내리는 힘입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>cocoon</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>A silky shell made by insects when they change shape.</p></div>
-            <div class="field"><h3>In simple words</h3><p>A cocoon is a soft, silky home where a caterpillar sleeps and turns into a butterfly.</p></div>
-            <div class="field"><h3>Example</h3><p>Inside the cocoon, the caterpillar changes, ready to be a butterfly.</p></div>
-            <div class="parent" lang="ko"><strong>고치, 번데기 집</strong> : 애벌레가 나비로 변하기 위해 머무는 실크로 만든 집입니다. (철자 주의: c-o-c-o-o-n)</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>mall</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>a building with lots of stores</p></div>
-            <div class="field"><h3>In simple words</h3><p>A mall is a big indoor shopping center filled with clothes shops, toy stores, and restaurants.</p></div>
-            <div class="field"><h3>Example</h3><p>We visited the mall to shop for new clothes and enjoy a meal at the food court.</p></div>
-            <div class="parent" lang="ko"><strong>쇼핑몰</strong> : 한 건물 안에 옷가게, 장난감점, 푸드코트 등 다양한 상점들이 모여 있는 대형 쇼핑 공간입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>fantastic</h2><span class="part">adjective</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>Very good, great.</p></div>
-            <div class="field"><h3>In simple words</h3><p>Fantastic means really wonderful, great, and exciting!</p></div>
-            <div class="field"><h3>Example</h3><p>The amazing performance at the concert last night was absolutely fantastic!</p></div>
-            <div class="parent" lang="ko"><strong>환상적인, 정말 멋진</strong> : 환호하는 관객과 멋진 무대처럼 “정말 최고로 멋지고 훌륭해!” 할 때 쓰는 표현입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>chase</h2><span class="part">verb</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>to run after someone or something</p></div>
-            <div class="field"><h3>In simple words</h3><p>To chase means to run quickly after someone or a bouncing ball to catch it.</p></div>
-            <div class="field"><h3>Example</h3><p>The dog loves to chase after the ball in the park during our evening walks.</p></div>
-            <div class="parent" lang="ko"><strong>뒤쫓다, 쫓아가다</strong> : 공원 잔디밭 위로 튀어가는 공을 잡으려고 와다다 빠르게 뒤쫓아 달려가는 동작입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>toad</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>an animal like a frog</p></div>
-            <div class="field"><h3>In simple words</h3><p>A toad is a bumpy creature like a frog that sits by a pond and catches bugs with a fast sticky tongue.</p></div>
-            <div class="field"><h3>Example</h3><p>The tiny toad sat on a rock by the pond. It caught flies with its long, sticky tongue.</p></div>
-            <div class="parent" lang="ko"><strong>두꺼비</strong> : 개구리와 비슷하지만 피부가 올록볼록하며, 연못가 바위 위에 앉아 있다가 긴 혀로 곤충을 쏙 잡아먹는 동물입니다.</div>
-          </div>
-        </details>
-      </section>
-    </div>
-
-    <div class="deck-group has-a-visible" id="section-b">
-      <div class="section-banner is-b" lang="ko">
-        <h2>Section B · Fill in the Blanks &amp; Word Forms (10 Words)</h2>
-        <p>시험 가이드: 문장의 문맥과 품사(명사/동사/형용사)를 확인하고, 필요하면 복수형(-s)이나 동사 변형(-ed, -ing, 불규칙 과거형)으로 바꿔 써야 해요!</p>
-      </div>
-      <section class="deck deck-b" aria-label="Section B ten vocabulary cards">
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>scrub</h2><span class="part">verb</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>to roughly clean something</p></div>
-            <div class="field"><h3>In simple words</h3><p>To scrub means to rub something really hard with a brush or sponge to make it clean.</p></div>
-            <div class="field"><h3>Example</h3><p>He had to scrub the stubborn stain on the carpet multiple times to remove it completely.</p></div>
-            <div class="forms-box" lang="ko">변형 주의: scrubs · scrubbed · scrubbing (b를 한 번 더!)</div>
-            <div class="parent" lang="ko"><strong>문질러 씻다 (닦다)</strong> : 더러운 얼룩이나 때를 솔이나 수세미로 힘주어 쓱쓱 문질러 닦아내는 동작입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>hide</h2><span class="part">verb</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>put or keep out of sight</p></div>
-            <div class="field"><h3>In simple words</h3><p>To hide means to put something or yourself in a secret place where nobody can see it.</p></div>
-            <div class="field"><h3>Example</h3><p>She decided to hide her secret diary under her bed. She hoped no one would find it there.</p></div>
-            <div class="forms-box" lang="ko">변형 주의: hides · hid (불규칙 과거!) · hiding (e 빼고 -ing!)</div>
-            <div class="parent" lang="ko"><strong>숨기다, 감추다</strong> : 다른 사람 눈에 띄지 않도록 비밀 일기장을 침대 밑 깊숙이 쏙 밀어 넣어 감추는 행동입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>creek</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>a small stream or brook</p></div>
-            <div class="field"><h3>In simple words</h3><p>A creek is a clear, shallow stream or little brook of fresh water flowing in nature.</p></div>
-            <div class="field"><h3>Example</h3><p>The children played by the creek, skipping stones and searching for fish in the small river.</p></div>
-            <div class="forms-box" lang="ko">복수형: a creek → creeks</div>
-            <div class="parent" lang="ko"><strong>시내, 냇가, 작은 개울</strong> : 큰 강보다 폭이 좁고 물이 얕아 조약돌 물수제비도 뜨고 작은 물고기도 관찰할 수 있는 맑고 졸졸 흐르는 개울가입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>tube</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>a long, hollow cylinder</p></div>
-            <div class="field"><h3>In simple words</h3><p>A tube is a long round hollow container that you can squeeze toothpaste or paint out of.</p></div>
-            <div class="field"><h3>Example</h3><p>He squeezed toothpaste from the tube onto his toothbrush.</p></div>
-            <div class="forms-box" lang="ko">복수형: a tube → tubes</div>
-            <div class="parent" lang="ko"><strong>튜브, 통</strong> : 치약이나 물감처럼 손으로 꾹 눌러서 내용물을 짜낼 수 있는 긴 원통형 용기입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>tale</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>An old story.</p></div>
-            <div class="field"><h3>In simple words</h3><p>A tale is an exciting old story or fairy tale.</p></div>
-            <div class="field"><h3>Example</h3><p>The boy's mother read him a bedtime tale to help him sleep.</p></div>
-            <div class="forms-box" lang="ko">복수형: a tale → tales</div>
-            <div class="parent" lang="ko"><strong>이야기, 동화</strong> : 엄마가 잠자리에서 읽어주는 동화책처럼 입에서 입으로 전해 내려오는 옛날이야기나 신기한 이야기입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>villain</h2><span class="part">noun</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>a bad person</p></div>
-            <div class="field"><h3>In simple words</h3><p>A villain is a bad, evil character in stories and comic books who causes trouble for heroes.</p></div>
-            <div class="field"><h3>Example</h3><p>The hero fought the evil villain bravely and saved the city!</p></div>
-            <div class="forms-box" lang="ko">복수형: a villain → villains (철자 주의: v-i-l-l-a-i-n)</div>
-            <div class="parent" lang="ko"><strong>악당</strong> : 만화나 동화 속에서 도시를 어지럽히고 영웅과 맞서 싸우는 나쁜 캐릭터입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>promise</h2><span class="part">verb</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>to say you will do something</p></div>
-            <div class="field"><h3>In simple words</h3><p>To promise means to give your word and say for sure that you will do something important.</p></div>
-            <div class="field"><h3>Example</h3><p>She promised to always be there for her best friend, no matter what challenges they faced together.</p></div>
-            <div class="forms-box" lang="ko">변형 주의: promises · promised · promising (e 빼고 -ing!)</div>
-            <div class="parent" lang="ko"><strong>약속하다</strong> : 친구와 손가락을 꼭 걸고 "내가 꼭 그렇게 할게!" 하고 마음을 담아 다짐하는 행동입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>invent</h2><span class="part">verb</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>to make something new</p></div>
-            <div class="field"><h3>In simple words</h3><p>To invent means to create or design something new that has never existed before.</p></div>
-            <div class="field"><h3>Example</h3><p>The scientist worked tirelessly in his lab to invent a new medicine.</p></div>
-            <div class="forms-box" lang="ko">동사 변형: invents · invented · inventing</div>
-            <div class="parent" lang="ko"><strong>발명하다</strong> : 세상에 없던 새로운 기계나 장치, 물건 등을 처음으로 만들어내는 것입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>sparkly</h2><span class="part">adjective</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>Shiny and reflecting light.</p></div>
-            <div class="field"><h3>In simple words</h3><p>Sparkly means shining brightly with flashing glimmers of light!</p></div>
-            <div class="field"><h3>Example</h3><p>The diamond necklace she wore to the party was sparkly and beautiful.</p></div>
-            <div class="forms-box" lang="ko">형용사 (명사를 꾸며요 · 변형 없음, 예: a sparkly dress)</div>
-            <div class="parent" lang="ko"><strong>반짝반짝 빛나는</strong> : 빛을 받아 별처럼 반짝반짝 빛나는 보석 목걸이처럼 눈부시게 빛나는 모양입니다.</div>
-          </div>
-        </details>
-        <details class="card" open>
-          <summary><span class="picture"></span><span><span class="word-line"><h2>sail</h2><span class="part">verb</span></span></span></summary>
-          <div class="back">
-            <div class="field"><h3>Meaning</h3><p>To travel in a boat.</p></div>
-            <div class="field"><h3>In simple words</h3><p>To sail means to travel across the water on a boat with the wind.</p></div>
-            <div class="field"><h3>Example</h3><p>They got onto the boat, ready to sail away to distant islands.</p></div>
-            <div class="forms-box" lang="ko">동사 변형: sails · sailed · sailing</div>
-            <div class="parent" lang="ko"><strong>항해하다, 돛을 달고 나아가다</strong> : 바람을 타고 배를 몰아 바다나 호수를 건너가는 동작입니다.</div>
-          </div>
-        </details>
-      </section>
-    </div>
+    <section class="deck" aria-label="Ten vocabulary cards">
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>hurt</h2><span class="part">verb</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>to have pain</p></div>
+          <div class="field"><h3>In simple words</h3><p>To hurt means to feel sore pain when you scrape or bump your body.</p></div>
+          <div class="field"><h3>Example</h3><p>I hurt my hand yesterday when I fell on the ground.</p></div>
+          <div class="parent"><strong>다치다, 아프다</strong> : 넘어져서 손바닥이 까져 눈물이 찔끔 나고 욱신거려 호호 부는 아픈 상태입니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>liar</h2><span class="part">noun</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>someone who tells lies</p></div>
+          <div class="field"><h3>In simple words</h3><p>A liar is a person who often tells fibs and does not speak the truth.</p></div>
+          <div class="field"><h3>Example</h3><p>Nobody trusted the old lady because she was a famous liar.</p></div>
+          <div class="parent"><strong>거짓말쟁이</strong> : 이솝우화의 양치기 소년처럼, 사실이 아닌 거짓말을 자꾸 해서 사람들을 속이고 신뢰를 잃어버린 사람을 말합니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>attach</h2><span class="part">verb</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>to connect something</p></div>
+          <div class="field"><h3>In simple words</h3><p>To attach means to clip, fasten, or join one thing onto another so they stay connected.</p></div>
+          <div class="field"><h3>Example</h3><p>I attached the leash to the dog's collar and took it for a walk.</p></div>
+          <div class="parent"><strong>붙이다, 연결하다</strong> : 산책을 나가기 위해 강아지 목줄 고리를 목걸이 링에 딸깍 하고 연결하는 동작입니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>in tears</h2><span class="part">idiom</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>crying; weeping</p></div>
+          <div class="field"><h3>In simple words</h3><p>To be in tears means having real tears roll down your cheeks because you feel sad or touched.</p></div>
+          <div class="field"><h3>Example</h3><p>I was in tears when I learned that my best friend was leaving the country. I'd miss her so much!</p></div>
+          <div class="parent"><strong>눈물을 흘리는, 울고 있는</strong> : 단짝 친구가 멀리 떠나게 되어 너무 슬프고 아쉬운 마음에 두 눈에서 눈물이 주르륵 흐르는 상태입니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>furious</h2><span class="part">adjective</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>extremely angry</p></div>
+          <div class="field"><h3>In simple words</h3><p>Furious means super, extraordinarily angry, so angry that you feel like steam is coming out of your ears!</p></div>
+          <div class="field"><h3>Example</h3><p>Jamie was furious when his sister broke his phone. I'd never seen him so angry.</p></div>
+          <div class="parent"><strong>몹시 화가 난, 격노한</strong> : 소중한 물건이 망가졌을 때처럼 얼굴이 빨개지고 귀에서 김이 날 정도로 머리끝까지 화가 난 상태입니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>heap</h2><span class="part">verb</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>to put in a large pile</p></div>
+          <div class="field"><h3>In simple words</h3><p>To heap means to gather and pile a lot of things into a tall, big stack.</p></div>
+          <div class="field"><h3>Example</h3><p>I heaped the branches and leaves into a big pile, ready to put in the trash.</p></div>
+          <div class="parent"><strong>수북이 쌓다, 쌓아 올리다</strong> : 가을 마당에서 갈퀴로 낙엽과 나뭇가지들을 모아 산더미처럼 커다랗게 쌓아 올리는 행동입니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>group</h2><span class="part">noun</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>many people or things put together</p></div>
+          <div class="field"><h3>In simple words</h3><p>A group is a number of people or things gathered together in one place.</p></div>
+          <div class="field"><h3>Example</h3><p>A group of friends were at the park for a picnic and some outdoor games.</p></div>
+          <div class="parent"><strong>무리, 그룹, 모임</strong> : 공원에 소풍을 나와 함께 어울리는 여러 친구들처럼, 많은 사람이나 물건이 한데 모여 있는 것입니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>waste</h2><span class="part">verb</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>to use too much of something</p></div>
+          <div class="field"><h3>In simple words</h3><p>To waste means to throw away or use up too much of something valuable like food or water without needing it.</p></div>
+          <div class="field"><h3>Example</h3><p>It's important not to waste food if you want to help protect the environment.</p></div>
+          <div class="parent"><strong>낭비하다, 허비하다</strong> : 멀쩡한 음식을 남기고 버리거나 물을 마구 틀어놓는 것처럼 소중한 자원을 필요 이상으로 써버리는 행동입니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>complete</h2><span class="part">adjective</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>having all the parts; whole</p></div>
+          <div class="field"><h3>In simple words</h3><p>Complete means totally finished with every single piece in place and nothing missing.</p></div>
+          <div class="field"><h3>Example</h3><p>She spent hours trying to finish the jigsaw puzzle. Seeing the complete puzzle made her feel happy.</p></div>
+          <div class="parent"><strong>완전한, 완성된</strong> : 퍼즐 조각이 하나도 빠짐없이 모든 부분이 다 맞추어져 온전히 끝난 상태입니다.</div>
+        </div>
+      </details>
+      <details class="card" open>
+        <summary><span class="picture"></span><span><span class="word-line"><h2>tricky</h2><span class="part">adjective</span></span></span></summary>
+        <div class="back">
+          <div class="field"><h3>Meaning</h3><p>hard to do</p></div>
+          <div class="field"><h3>In simple words</h3><p>Tricky describes something clever, difficult, or challenging that takes careful thinking to solve.</p></div>
+          <div class="field"><h3>Example</h3><p>The puzzle was tricky, but she enjoyed the challenge. Difficult puzzles are fun!</p></div>
+          <div class="parent"><strong>까다로운, 풀기 어려운</strong> : 복잡한 미로나 퍼즐처럼 한눈에 쉽게 풀리지 않아 머리를 쓰며 집중해야 하는 만만치 않은 상태입니다.</div>
+        </div>
+      </details>
+    </section>
   </main>
   <script>
     function hardRefresh() {
@@ -554,33 +348,10 @@
     }
 
     const urlParams = new URLSearchParams(window.location.search);
-    const cacheKey = urlParams.get("v") || "20261207_ab";
-    document.querySelectorAll(".deck-a .picture").forEach(el => {
-      el.style.backgroundImage = `url("images/review_set_a.png?v=${cacheKey}")`;
+    const cacheKey = urlParams.get("v") || "20261208_fri";
+    document.querySelectorAll(".picture").forEach(el => {
+      el.style.backgroundImage = `url("images/Gemini_Generated_Image_ubono3ubono3ubon.png?v=${cacheKey}")`;
     });
-    document.querySelectorAll(".deck-b .picture").forEach(el => {
-      el.style.backgroundImage = `url("images/review_set_b.png?v=${cacheKey}")`;
-    });
-
-    const secA = document.getElementById("section-a");
-    const secB = document.getElementById("section-b");
-    const filterButtons = document.querySelectorAll(".filter-btn");
-
-    function applyFilter(mode) {
-      secA.hidden = mode === "b";
-      secB.hidden = mode === "a";
-      secB.classList.toggle("has-a-visible", mode === "all");
-      filterButtons.forEach(btn => {
-        btn.classList.toggle("is-active", btn.dataset.filter === mode);
-      });
-    }
-
-    filterButtons.forEach(btn => {
-      btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
-    });
-
-    const initSet = urlParams.get("set");
-    if (initSet === "a" || initSet === "b") applyFilter(initSet);
   </script>
 </body>
 </html>
