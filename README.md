@@ -41,3 +41,4 @@ Worksheet photos named `IMG_*.JPG`, `IMG_*.jpg`, or `IMG_*.jpeg` directly inside
 - **Week 7 (Test Week 8)**: starry, image, group, local, complete, waste, guilty, clear, health, tricky
 - **Review Test (2 Sets, 20 Words)** — **Section A**: huge, paradise, simple, obey, wisdom, cocoon, mall, fantastic, chase, toad / **Section B**: scrub, hide, creek, tube, tale, villain, promise, invent, sparkly, sail
 - **Friday Review Test (10 Words)**: hurt, liar, attach, in tears, furious, heap, group, waste, complete, tricky
+- **Unit 4-10**: canary, pitch, evolve, perfectly, fin, stocky, blubber, risk, fuel, pirate
