@@ -177,7 +177,7 @@
       justify-self: center;
       border: 1px solid var(--line);
       border-radius: 8px;
-      background-image: url("images/review_dec16_1.png?v=20261216_r20");
+      background-image: url("images/review_dec16_1.png?v=20261216_r20f");
       background-repeat: no-repeat;
       background-size: 500% 200%;
     }
@@ -328,6 +328,14 @@
       display: block !important;
     }
 
+    #forms-answer {
+      white-space: pre-line;
+      border-left-color: var(--coral);
+      background: #fdf5f2;
+      font-size: 17px;
+      line-height: 1.55;
+    }
+
     nav {
       display: flex;
       justify-content: space-between;
@@ -411,6 +419,10 @@
             <button class="hint-button" id="example-button" type="button" aria-expanded="false" aria-controls="example-answer"><span>Example</span></button>
             <p class="answer-text hint-answer" id="example-answer" aria-hidden="true"></p>
           </section>
+          <section class="hint-section">
+            <button class="hint-button" id="forms-button" type="button" aria-expanded="false" aria-controls="forms-answer"><span>Word forms (단어 변형)</span></button>
+            <p class="answer-text hint-answer" id="forms-answer" aria-hidden="true"></p>
+          </section>
         </div>
       </div>
     </section>
@@ -429,6 +441,7 @@
             "book": "to see something as true",
             "simple": "To believe means to feel sure in your heart that something is real and true.",
             "example": "I don't believe in aliens, because I've not seen one!",
+            "forms": "I believe (present tense)\nhe believes (3rd person)\nI am believing (present/past progressive)\nI believed (past tense)",
             "image": "A child by a Christmas tree holding hands over heart believing Santa is real"
       },
       {
@@ -437,6 +450,7 @@
             "book": "being strong and not afraid",
             "simple": "Brave means having courage and standing strong without being scared or running away.",
             "example": "The girl was very brave and wasn't scared of the wolf.",
+            "forms": "brave (base)\nbraver (comparative)\nbravest (superlative)",
             "image": "A courageous girl fearlessly protecting a puppy from a fierce wolf"
       },
       {
@@ -445,6 +459,7 @@
             "book": "a group of clowns, acrobats and animals that perform funny shows",
             "simple": "A circus is a fun show in a big tent with clowns, acrobats, and performers.",
             "example": "I hate circuses because they always have scary clowns.",
+            "forms": "circus (singular)\ncircuses (plural)",
             "image": "A colorful circus tent with a friendly clown"
       },
       {
@@ -453,6 +468,7 @@
             "book": "the land next to or close to the sea",
             "simple": "The coast is the sandy or rocky edge of land right next to the ocean waves.",
             "example": "I love walking along the coast in Busan, the sound of waves relaxes me.",
+            "forms": "coast (singular)\ncoasts (plural)",
             "image": "A smiling person walking along a sunny curved seaside coast right next to rolling blue ocean waves"
       },
       {
@@ -461,6 +477,7 @@
             "book": "to hit into something hard",
             "simple": "To crash means to bump or smash hard into something with a loud hit.",
             "example": "The old lady crashed her car into the bridge, because of ice on the road.",
+            "forms": "I crash (present tense)\nhe crashes (3rd person)\nI am crashing (present/past progressive)\nI crashed (past tense)",
             "image": "A toy bumper car gently bumping a cushion"
       },
       {
@@ -469,6 +486,7 @@
             "book": "extremely angry",
             "simple": "Furious means super, extraordinarily angry, so angry that you feel like steam is coming out of your ears!",
             "example": "Jamie was furious when his sister broke his phone. I'd never seen him so angry.",
+            "forms": "furious (base)\nmore furious (comparative)\nmost furious (superlative)",
             "image": "A child with an exaggerated furious face, red cheeks, and steam from ears because a toy broke"
       },
       {
@@ -477,6 +495,7 @@
             "book": "wanting too many things",
             "simple": "Greedy describes someone who wants to keep all the treats and toys for themselves without sharing.",
             "example": "Annie was not greedy. Even though she was hungry, she shared her snacks with her friends.",
+            "forms": "greedy (base)\ngreedier (comparative)\ngreediest (superlative)",
             "image": "A greedy child clutching a huge pile of donuts and sweet snacks refusing to share"
       },
       {
@@ -485,6 +504,7 @@
             "book": "a small, simple house or shelter",
             "simple": "A hut is a small, cozy shelter built simply out of wood or thatch.",
             "example": "The witch lived in a small, wooden hut in the middle of the forest.",
+            "forms": "hut (singular)\nhuts (plural)",
             "image": "A small rustic wooden log hut in a green forest with gentle smoke curling from its chimney"
       },
       {
@@ -493,6 +513,7 @@
             "book": "to get better at something",
             "simple": "To improve means to practice and grow better and better at doing something!",
             "example": "I want to improve my reading skills, so I'm going to practice every night before bed.",
+            "forms": "I improve (present tense)\nhe improves (3rd person)\nI am improving (present/past progressive)\nI improved (past tense)",
             "image": "A happy child reading a book with confidence next to a rising star progress chart"
       },
       {
@@ -501,6 +522,7 @@
             "book": "to grab and pull something suddenly",
             "simple": "To jerk means to quickly grab and pull something with a sharp motion.",
             "example": "The door was stuck, so I jerked it open.",
+            "forms": "I jerk (present tense)\nhe jerks (3rd person)\nI am jerking (present/past progressive)\nI jerked (past tense)",
             "image": "A boy sharply pulling and jerking open a stuck door"
       },
       {
@@ -509,6 +531,7 @@
             "book": "the things that happen to someone by chance",
             "simple": "Luck is good or bad fortune that happens to you unexpectedly by chance!",
             "example": "People say it's good luck when a bird poops on you!",
+            "forms": "luck (uncountable noun - no plural)",
             "image": "A smiling child surrounded by lucky four-leaf clovers and golden sparkles as a little blue bird drops a funny white splash on their cap"
       },
       {
@@ -517,6 +540,7 @@
             "book": "to find your way",
             "simple": "To navigate means to find your way and follow the correct path without getting lost.",
             "example": "We couldn't navigate our way out of the maze. We were lost!",
+            "forms": "I navigate (present tense)\nhe navigates (3rd person)\nI am navigating (present/past progressive)\nI navigated (past tense)",
             "image": "A young adventurer with a compass and map finding the path out of a maze"
       },
       {
@@ -525,6 +549,7 @@
             "book": "how high or low a musical note is",
             "simple": "Pitch tells how high or how low a sound or musical note is, like a deep drum versus a high bird whistle.",
             "example": "The singer hit a high pitch note that sounded incredibly beautiful.",
+            "forms": "pitch (singular)\npitches (plural)",
             "image": "Musical notes climbing from a deep low blue note up to a sparkling high golden note as a singer hits a high pitch"
       },
       {
@@ -533,6 +558,7 @@
             "book": "to clean feathers (used for birds)",
             "simple": "To preen means for a bird to clean and smooth its feathers with its beak.",
             "example": "The parrot preened its feathers with its beak.",
+            "forms": "they preen (present tense)\nit preens (3rd person)\nit is preening (present/past progressive)\nit preened (past tense)",
             "image": "A colorful tropical parrot cleaning its feathers neatly with its beak"
       },
       {
@@ -541,6 +567,7 @@
             "book": "a root vegetable",
             "simple": "A radish is a crisp, crunchy, round root vegetable with leafy tops that grows under the soil.",
             "example": "I don't like the taste of radish, it's kind of yucky!",
+            "forms": "radish (singular)\nradishes (plural)",
             "image": "A fresh crisp round red radish root vegetable with vibrant green leafy tops from garden soil"
       },
       {
@@ -549,6 +576,7 @@
             "book": "a loud warning sound made by an emergency vehicle",
             "simple": "A siren is the loud wailing warning sound that police cars, ambulances, and fire trucks make to clear the road.",
             "example": "We heard the loud siren of the fire truck rushing down the street.",
+            "forms": "siren (singular)\nsirens (plural)",
             "image": "Close-up of a red fire truck roof with flashing red and blue lights and loud zigzag sound waves blasting from its siren"
       },
       {
@@ -557,6 +585,7 @@
             "book": "a tiny, bright piece of fire or flash of light",
             "simple": "A spark is a tiny glowing bit of fire or bright flash of light that pops and flies into the air.",
             "example": "A bright spark flew up into the night air from the crackling campfire.",
+            "forms": "spark (singular)\nsparks (plural)",
             "image": "Glowing golden-orange sparks popping and floating up into the night sky from a crackling campfire"
       },
       {
@@ -565,6 +594,7 @@
             "book": "strongly and solidly built",
             "simple": "Sturdy describes something built so strong and solid that it does not wobble or break easily.",
             "example": "The new bridge over the river was strong and sturdy. It needed to carry lots of weight.",
+            "forms": "sturdy (base)\nsturdier (comparative)\nsturdiest (superlative)",
             "image": "A giant heavy elephant stomping across a rock-solid stone bridge over a river with complete stability"
       },
       {
@@ -573,6 +603,7 @@
             "book": "hard to do",
             "simple": "Tricky describes something clever, difficult, or challenging that takes careful thinking to solve.",
             "example": "The puzzle was tricky, but she enjoyed the challenge. Difficult puzzles are fun!",
+            "forms": "tricky (base)\ntrickier (comparative)\ntrickiest (superlative)",
             "image": "A determined girl with a sweat drop concentrating hard on a complicated 3D wooden labyrinth maze and tangled cords with a knotted thought cloud above"
       },
       {
@@ -581,12 +612,13 @@
             "book": "to use too much of something",
             "simple": "To waste means to throw away or use up too much of something valuable like food or water without needing it.",
             "example": "It's important not to waste food if you want to help protect the environment.",
+            "forms": "I waste (present tense)\nhe wastes (3rd person)\nI am wasting (present/past progressive)\nI wasted (past tense)",
             "image": "Good untouched food being scraped into an overflowing trash bin next to a running faucet"
       }
     ];
 
     const urlParams = new URLSearchParams(window.location.search);
-    const cacheKey = urlParams.get("v") || "20261216_r20";
+    const cacheKey = urlParams.get("v") || "20261216_r20f";
 
     const tabPart1 = document.getElementById("tab-part-1");
     const tabPart2 = document.getElementById("tab-part-2");
@@ -597,8 +629,10 @@
     const meaningPronounceButton = document.getElementById("meaning-pronounce-button");
     const simpleButton = document.getElementById("simple-button");
     const exampleButton = document.getElementById("example-button");
+    const formsButton = document.getElementById("forms-button");
     const simpleAnswer = document.getElementById("simple-answer");
     const exampleAnswer = document.getElementById("example-answer");
+    const formsAnswer = document.getElementById("forms-answer");
     const previousButton = document.getElementById("previous-button");
     const nextButton = document.getElementById("next-button");
     const counter = document.getElementById("counter");
@@ -623,6 +657,7 @@
       document.getElementById("book-meaning").textContent = item.book;
       simpleAnswer.textContent = item.simple;
       exampleAnswer.textContent = item.example;
+      formsAnswer.textContent = item.forms;
       resetHints();
       counter.textContent = `${String(currentIndex + 1).padStart(2, "0")} / ${words.length}`;
       progress.value = currentIndex + 1;
@@ -681,7 +716,7 @@
     }
 
     function resetHints() {
-      for (const [button, answer] of [[simpleButton, simpleAnswer], [exampleButton, exampleAnswer]]) {
+      for (const [button, answer] of [[simpleButton, simpleAnswer], [exampleButton, exampleAnswer], [formsButton, formsAnswer]]) {
         button.setAttribute("aria-expanded", "false");
         answer.classList.remove("is-visible");
         answer.setAttribute("aria-hidden", "true");
@@ -690,6 +725,7 @@
 
     simpleButton.addEventListener("click", () => toggleHint(simpleButton, simpleAnswer));
     exampleButton.addEventListener("click", () => toggleHint(exampleButton, exampleAnswer));
+    formsButton.addEventListener("click", () => toggleHint(formsButton, formsAnswer));
 
     previousButton.addEventListener("click", () => {
       if (currentIndex > 0) {
