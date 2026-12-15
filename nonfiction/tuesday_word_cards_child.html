@@ -118,6 +118,34 @@
       background: #dce6df;
     }
 
+    .part-switcher {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .part-tab {
+      min-height: 44px;
+      padding: 8px 14px;
+      border: 2px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    .part-tab.is-active {
+      border-color: var(--teal);
+      background: #e6f4f1;
+      color: var(--teal);
+    }
+
     progress {
       display: block;
       width: 100%;
@@ -149,7 +177,7 @@
       justify-self: center;
       border: 1px solid var(--line);
       border-radius: 8px;
-      background-image: url("images/Gemini_Generated_Image_ubono3ubono3ubon.png?v=20261213_u410v3");
+      background-image: url("images/review_dec16_1.png?v=20261216_r20");
       background-repeat: no-repeat;
       background-size: 500% 200%;
     }
@@ -329,7 +357,7 @@
   <main>
     <header>
       <div>
-        <p class="eyebrow">Nonfiction · Unit 4-10</p>
+        <p class="eyebrow">Nonfiction · Review Test (20 Words)</p>
         <h1>Word Practice</h1>
       </div>
       <div class="header-actions">
@@ -341,21 +369,26 @@
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 2v6h-6M3 12a9 9 0 0 1 15-6.7L21 8M3 22v-6h6M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
           <span>새로고침</span>
         </button>
-        <span class="counter" id="counter" aria-live="polite">01 / 10</span>
+        <span class="counter" id="counter" aria-live="polite">01 / 20</span>
       </div>
     </header>
 
+    <div class="part-switcher" role="tablist" aria-label="Quick jump parts">
+      <button class="part-tab is-active" id="tab-part-1" type="button" role="tab" aria-selected="true" lang="ko">Part 1 (01 ~ 10)</button>
+      <button class="part-tab" id="tab-part-2" type="button" role="tab" aria-selected="false" lang="ko">Part 2 (11 ~ 20)</button>
+    </div>
+
     <div class="progress-track">
-      <progress id="progress" value="1" max="10" aria-label="Word progress">1 of 10</progress>
+      <progress id="progress" value="1" max="20" aria-label="Word progress">1 of 20</progress>
     </div>
 
     <section class="word-panel" aria-live="polite">
       <div class="scene" id="scene" role="img" aria-label="Vocabulary illustration"></div>
       <div class="word-copy">
         <div class="word-meta">
-          <h2 id="word">canary</h2>
-          <span class="part" id="part">noun</span>
-          <button class="pronounce-button" id="pronounce-button" type="button" aria-label="Hear pronunciation for canary" title="Hear pronunciation">
+          <h2 id="word">believe</h2>
+          <span class="part" id="part">verb</span>
+          <button class="pronounce-button" id="pronounce-button" type="button" aria-label="Hear pronunciation for believe" title="Hear pronunciation">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
           </button>
         </div>
@@ -391,12 +424,100 @@
   <script>
     const words = [
       {
-            "word": "canary",
+            "word": "believe",
+            "part": "verb",
+            "book": "to see something as true",
+            "simple": "To believe means to feel sure in your heart that something is real and true.",
+            "example": "I don't believe in aliens, because I've not seen one!",
+            "image": "A child by a Christmas tree holding hands over heart believing Santa is real"
+      },
+      {
+            "word": "brave",
+            "part": "adjective",
+            "book": "being strong and not afraid",
+            "simple": "Brave means having courage and standing strong without being scared or running away.",
+            "example": "The girl was very brave and wasn't scared of the wolf.",
+            "image": "A courageous girl fearlessly protecting a puppy from a fierce wolf"
+      },
+      {
+            "word": "circus",
             "part": "noun",
-            "book": "a small, brightly colored songbird known for its singing",
-            "simple": "A canary is a tiny, bright yellow bird that loves to sing sweet, cheerful songs.",
-            "example": "The canary sang cheerfully in its cage, filling the room with beautiful song.",
-            "image": "A bright sunny-yellow canary songbird singing musical notes happily inside a birdcage"
+            "book": "a group of clowns, acrobats and animals that perform funny shows",
+            "simple": "A circus is a fun show in a big tent with clowns, acrobats, and performers.",
+            "example": "I hate circuses because they always have scary clowns.",
+            "image": "A colorful circus tent with a friendly clown"
+      },
+      {
+            "word": "coast",
+            "part": "noun",
+            "book": "the land next to or close to the sea",
+            "simple": "The coast is the sandy or rocky edge of land right next to the ocean waves.",
+            "example": "I love walking along the coast in Busan, the sound of waves relaxes me.",
+            "image": "A smiling person walking along a sunny curved seaside coast right next to rolling blue ocean waves"
+      },
+      {
+            "word": "crash",
+            "part": "verb",
+            "book": "to hit into something hard",
+            "simple": "To crash means to bump or smash hard into something with a loud hit.",
+            "example": "The old lady crashed her car into the bridge, because of ice on the road.",
+            "image": "A toy bumper car gently bumping a cushion"
+      },
+      {
+            "word": "furious",
+            "part": "adjective",
+            "book": "extremely angry",
+            "simple": "Furious means super, extraordinarily angry, so angry that you feel like steam is coming out of your ears!",
+            "example": "Jamie was furious when his sister broke his phone. I'd never seen him so angry.",
+            "image": "A child with an exaggerated furious face, red cheeks, and steam from ears because a toy broke"
+      },
+      {
+            "word": "greedy",
+            "part": "adjective",
+            "book": "wanting too many things",
+            "simple": "Greedy describes someone who wants to keep all the treats and toys for themselves without sharing.",
+            "example": "Annie was not greedy. Even though she was hungry, she shared her snacks with her friends.",
+            "image": "A greedy child clutching a huge pile of donuts and sweet snacks refusing to share"
+      },
+      {
+            "word": "hut",
+            "part": "noun",
+            "book": "a small, simple house or shelter",
+            "simple": "A hut is a small, cozy shelter built simply out of wood or thatch.",
+            "example": "The witch lived in a small, wooden hut in the middle of the forest.",
+            "image": "A small rustic wooden log hut in a green forest with gentle smoke curling from its chimney"
+      },
+      {
+            "word": "improve",
+            "part": "verb",
+            "book": "to get better at something",
+            "simple": "To improve means to practice and grow better and better at doing something!",
+            "example": "I want to improve my reading skills, so I'm going to practice every night before bed.",
+            "image": "A happy child reading a book with confidence next to a rising star progress chart"
+      },
+      {
+            "word": "jerk",
+            "part": "verb",
+            "book": "to grab and pull something suddenly",
+            "simple": "To jerk means to quickly grab and pull something with a sharp motion.",
+            "example": "The door was stuck, so I jerked it open.",
+            "image": "A boy sharply pulling and jerking open a stuck door"
+      },
+      {
+            "word": "luck",
+            "part": "noun",
+            "book": "the things that happen to someone by chance",
+            "simple": "Luck is good or bad fortune that happens to you unexpectedly by chance!",
+            "example": "People say it's good luck when a bird poops on you!",
+            "image": "A smiling child surrounded by lucky four-leaf clovers and golden sparkles as a little blue bird drops a funny white splash on their cap"
+      },
+      {
+            "word": "navigate",
+            "part": "verb",
+            "book": "to find your way",
+            "simple": "To navigate means to find your way and follow the correct path without getting lost.",
+            "example": "We couldn't navigate our way out of the maze. We were lost!",
+            "image": "A young adventurer with a compass and map finding the path out of a maze"
       },
       {
             "word": "pitch",
@@ -407,71 +528,68 @@
             "image": "Musical notes climbing from a deep low blue note up to a sparkling high golden note as a singer hits a high pitch"
       },
       {
-            "word": "evolve",
+            "word": "preen",
             "part": "verb",
-            "book": "to change over many millions of years",
-            "simple": "To evolve means for living things to slowly change and grow new features over millions of years.",
-            "example": "Charles Darwin's theory explains how species evolve and change over millions of years.",
-            "image": "A three-stage progression showing an ancient fish evolving into an amphibian and then a land creature over millions of years"
+            "book": "to clean feathers (used for birds)",
+            "simple": "To preen means for a bird to clean and smooth its feathers with its beak.",
+            "example": "The parrot preened its feathers with its beak.",
+            "image": "A colorful tropical parrot cleaning its feathers neatly with its beak"
       },
       {
-            "word": "perfectly",
-            "part": "adverb",
-            "book": "exactly right or complete",
-            "simple": "Perfectly means done just right with zero mistakes—neither too much nor too little!",
-            "example": "The newly baked cookies were perfectly golden brown and just the right amount of chewy in the center.",
-            "image": "A sparkling golden-brown cookie baked perfectly right in the center, contrasted with a burnt cookie and raw dough"
-      },
-      {
-            "word": "fin",
+            "word": "radish",
             "part": "noun",
-            "book": "something fish use to swim",
-            "simple": "A fin is the flat wing-like part on a fish or shark's body that helps it steer and swim fast in water.",
-            "example": "The shark used its powerful fin to swim quickly through the water.",
-            "image": "A shark swimming fast underwater with a glowing spotlight highlighting its dorsal fin and tail fin"
+            "book": "a root vegetable",
+            "simple": "A radish is a crisp, crunchy, round root vegetable with leafy tops that grows under the soil.",
+            "example": "I don't like the taste of radish, it's kind of yucky!",
+            "image": "A fresh crisp round red radish root vegetable with vibrant green leafy tops from garden soil"
       },
       {
-            "word": "stocky",
+            "word": "siren",
+            "part": "noun",
+            "book": "a loud warning sound made by an emergency vehicle",
+            "simple": "A siren is the loud wailing warning sound that police cars, ambulances, and fire trucks make to clear the road.",
+            "example": "We heard the loud siren of the fire truck rushing down the street.",
+            "image": "Close-up of a red fire truck roof with flashing red and blue lights and loud zigzag sound waves blasting from its siren"
+      },
+      {
+            "word": "spark",
+            "part": "noun",
+            "book": "a tiny, bright piece of fire or flash of light",
+            "simple": "A spark is a tiny glowing bit of fire or bright flash of light that pops and flies into the air.",
+            "example": "A bright spark flew up into the night air from the crackling campfire.",
+            "image": "Glowing golden-orange sparks popping and floating up into the night sky from a crackling campfire"
+      },
+      {
+            "word": "sturdy",
             "part": "adjective",
-            "book": "short, thick and very strong",
-            "simple": "Stocky describes someone or an animal that is short, broad, solidly built, and very strong.",
-            "example": "The bulldog was short and stocky, with a strong build and a sturdy frame.",
-            "image": "A short, thick, broad-chested muscular stocky bulldog standing firmly on a flat rock beside a tall skinny greyhound"
+            "book": "strongly and solidly built",
+            "simple": "Sturdy describes something built so strong and solid that it does not wobble or break easily.",
+            "example": "The new bridge over the river was strong and sturdy. It needed to carry lots of weight.",
+            "image": "A giant heavy elephant stomping across a rock-solid stone bridge over a river with complete stability"
       },
       {
-            "word": "blubber",
-            "part": "noun",
-            "book": "a layer of fat some animals have",
-            "simple": "Blubber is a thick, cozy blanket of fat under a whale or seal's skin that keeps it warm in freezing seas.",
-            "example": "The bowhead whale's thick blubber helps it stay warm in cold water.",
-            "image": "A bowhead whale swimming in icy arctic water with a magnifying glass zooming in on its thick yellow fat layer blocking cold snowflakes"
+            "word": "tricky",
+            "part": "adjective",
+            "book": "hard to do",
+            "simple": "Tricky describes something clever, difficult, or challenging that takes careful thinking to solve.",
+            "example": "The puzzle was tricky, but she enjoyed the challenge. Difficult puzzles are fun!",
+            "image": "A determined girl with a sweat drop concentrating hard on a complicated 3D wooden labyrinth maze and tangled cords with a knotted thought cloud above"
       },
       {
-            "word": "risk",
-            "part": "noun",
-            "book": "something that is dangerous or could get you hurt",
-            "simple": "A risk is a chance that something dangerous could happen or you might get hurt.",
-            "example": "Despite the risk of danger she decided to go skydiving for the first time.",
-            "image": "A nervous explorer hesitating at the edge of a crumbling broken rope bridge over a deep canyon with a red and yellow hazard triangle above"
-      },
-      {
-            "word": "fuel",
-            "part": "noun",
-            "book": "something that can be burned to make energy",
-            "simple": "Fuel is something like gas, wood, or coal that gets burned to give energy and make cars or trucks move.",
-            "example": "The truck driver filled up the tank with fuel before driving across the country.",
-            "image": "Close-up of a red fuel nozzle and jerrycan pouring golden fuel into a tank surrounded by flames, lightning energy bolts, and a green full gauge"
-      },
-      {
-            "word": "pirate",
-            "part": "noun",
-            "book": "a person who robs ships at sea",
-            "simple": "A pirate is a sea robber who sails on a ship looking for treasure and other boats to steal from.",
-            "example": "The pirate captain commanded his crew to raise the skull-and-crossbones flag.",
-            "image": "A storybook pirate captain with an eye patch and hat raising a skull-and-crossbones flag on a ship at sea"
+            "word": "waste",
+            "part": "verb",
+            "book": "to use too much of something",
+            "simple": "To waste means to throw away or use up too much of something valuable like food or water without needing it.",
+            "example": "It's important not to waste food if you want to help protect the environment.",
+            "image": "Good untouched food being scraped into an overflowing trash bin next to a running faucet"
       }
     ];
 
+    const urlParams = new URLSearchParams(window.location.search);
+    const cacheKey = urlParams.get("v") || "20261216_r20";
+
+    const tabPart1 = document.getElementById("tab-part-1");
+    const tabPart2 = document.getElementById("tab-part-2");
     const scene = document.getElementById("scene");
     const wordElement = document.getElementById("word");
     const partElement = document.getElementById("part");
@@ -485,12 +603,14 @@
     const nextButton = document.getElementById("next-button");
     const counter = document.getElementById("counter");
     const progress = document.getElementById("progress");
-    let currentIndex = 0;
+    let currentIndex = urlParams.get("part") === "2" ? 10 : 0;
 
     function showWord() {
       const item = words[currentIndex];
-      const column = currentIndex % 5;
-      const row = Math.floor(currentIndex / 5);
+      const sheetNum = currentIndex < 10 ? 1 : 2;
+      const localIndex = currentIndex % 10;
+      const column = localIndex % 5;
+      const row = Math.floor(localIndex / 5);
 
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
       wordElement.textContent = item.word;
@@ -498,6 +618,7 @@
       pronounceButton.setAttribute("aria-label", `Hear pronunciation for ${item.word}`);
       meaningPronounceButton.setAttribute("aria-label", `Hear meaning: ${item.book}`);
       scene.setAttribute("aria-label", item.image);
+      scene.style.backgroundImage = `url("images/review_dec16_${sheetNum}.png?v=${cacheKey}")`;
       scene.style.backgroundPosition = `${column * 25}% ${row * 100}%`;
       document.getElementById("book-meaning").textContent = item.book;
       simpleAnswer.textContent = item.simple;
@@ -507,7 +628,21 @@
       progress.value = currentIndex + 1;
       previousButton.disabled = currentIndex === 0;
       nextButton.disabled = currentIndex === words.length - 1;
+      tabPart1.classList.toggle("is-active", sheetNum === 1);
+      tabPart1.setAttribute("aria-selected", String(sheetNum === 1));
+      tabPart2.classList.toggle("is-active", sheetNum === 2);
+      tabPart2.setAttribute("aria-selected", String(sheetNum === 2));
     }
+
+    tabPart1.addEventListener("click", () => {
+      currentIndex = 0;
+      showWord();
+    });
+
+    tabPart2.addEventListener("click", () => {
+      currentIndex = 10;
+      showWord();
+    });
 
     function speakText(text) {
       if (!("speechSynthesis" in window)) return;
@@ -585,10 +720,6 @@
       url.searchParams.set("v", Date.now());
       window.location.replace(url.toString());
     }
-
-    const urlParams = new URLSearchParams(window.location.search);
-    const cacheKey = urlParams.get("v") || "20261213_u410v3";
-    scene.style.backgroundImage = `url("images/Gemini_Generated_Image_ubono3ubono3ubon.png?v=${cacheKey}")`;
 
     showWord();
   </script>
