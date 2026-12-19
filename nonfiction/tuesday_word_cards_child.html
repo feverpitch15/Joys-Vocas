@@ -249,6 +249,8 @@
       gap: 6px;
     }
 
+    .hint-section[hidden] { display: none; }
+
     .hint-button {
       display: flex;
       align-items: center;
@@ -386,7 +388,7 @@
             <button class="hint-button" id="example-button" type="button" aria-expanded="false" aria-controls="example-answer"><span>Example</span></button>
             <p class="answer-text hint-answer" id="example-answer" aria-hidden="true"></p>
           </section>
-          <section class="hint-section">
+          <section class="hint-section" id="forms-section" hidden>
             <button class="hint-button" id="forms-button" type="button" aria-expanded="false" aria-controls="forms-answer"><span>Word forms</span></button>
             <p class="answer-text hint-answer" id="forms-answer" aria-hidden="true"></p>
           </section>
@@ -408,7 +410,6 @@
             "book": "new, not old; young; just picked or made",
             "simple": "Fresh means brand-new, cool, crisp, or just picked from the tree—not old or stale!",
             "example": "After a long, hot day of hiking, the fresh breeze at the mountaintop was a welcome relief.",
-            "forms": "fresh (base)\nfresher (comparative)\nfreshest (superlative)",
             "image": "A glossy newly picked red apple with dewdrops and crisp green leaves contrasted beside a wrinkled old apple"
       },
       {
@@ -444,7 +445,6 @@
             "book": "turned to ice",
             "simple": "Frozen means so freezing cold that liquid has turned completely hard into solid ice.",
             "example": "The water became frozen after being left in the freezer overnight.",
-            "forms": "frozen (adjective - from verb freeze)",
             "image": "A clear glass of water turned completely into a solid sparkling blue ice block with icicles inside a frosty freezer"
       },
       {
@@ -462,7 +462,6 @@
             "book": "without other people",
             "simple": "Alone means being by yourself in a place with no other people around.",
             "example": "She preferred to be alone in her room, where she could read and relax without any distractions.",
-            "forms": "alone (adjective - no plural or -er/-est)",
             "image": "One single girl sitting peacefully alone reading a book in her quiet sunlit bedroom"
       },
       {
@@ -471,7 +470,6 @@
             "book": "the top or highest part of something; the biggest and strongest",
             "simple": "Apex describes being at the very tip-top peak—the highest, biggest, and strongest of all!",
             "example": "The tiger is the apex predator of the jungle, and all other animals fear it.",
-            "forms": "apex (adjective - describes the top/highest level)",
             "image": "A majestic tiger standing proudly at the very highest peak of a jungle cliff while smaller animals sit below"
       },
       {
@@ -504,6 +502,7 @@
     const meaningPronounceButton = document.getElementById("meaning-pronounce-button");
     const simpleButton = document.getElementById("simple-button");
     const exampleButton = document.getElementById("example-button");
+    const formsSection = document.getElementById("forms-section");
     const formsButton = document.getElementById("forms-button");
     const simpleAnswer = document.getElementById("simple-answer");
     const exampleAnswer = document.getElementById("example-answer");
@@ -530,7 +529,9 @@
       document.getElementById("book-meaning").textContent = item.book;
       simpleAnswer.textContent = item.simple;
       exampleAnswer.textContent = item.example;
-      formsAnswer.textContent = item.forms;
+      const showForms = (item.part === "noun" || item.part === "verb") && Boolean(item.forms);
+      formsSection.hidden = !showForms;
+      formsAnswer.textContent = showForms ? item.forms : "";
       resetHints();
       counter.textContent = `${String(currentIndex + 1).padStart(2, "0")} / ${words.length}`;
       progress.value = currentIndex + 1;
