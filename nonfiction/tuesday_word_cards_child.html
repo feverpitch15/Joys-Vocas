@@ -118,34 +118,6 @@
       background: #dce6df;
     }
 
-    .part-switcher {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .part-tab {
-      min-height: 44px;
-      padding: 8px 14px;
-      border: 2px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 700;
-      text-align: center;
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
-      user-select: none;
-    }
-
-    .part-tab.is-active {
-      border-color: var(--teal);
-      background: #e6f4f1;
-      color: var(--teal);
-    }
-
     progress {
       display: block;
       width: 100%;
@@ -177,7 +149,7 @@
       justify-self: center;
       border: 1px solid var(--line);
       border-radius: 8px;
-      background-image: url("images/review_dec16_1.png?v=20261216_r20f");
+      background-image: url("images/Gemini_Generated_Image_ubono3ubono3ubon.png?v=20261219_u411");
       background-repeat: no-repeat;
       background-size: 500% 200%;
     }
@@ -365,7 +337,7 @@
   <main>
     <header>
       <div>
-        <p class="eyebrow">Nonfiction · Review Test (20 Words)</p>
+        <p class="eyebrow">Nonfiction · Unit 4-11</p>
         <h1>Word Practice</h1>
       </div>
       <div class="header-actions">
@@ -377,26 +349,21 @@
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 2v6h-6M3 12a9 9 0 0 1 15-6.7L21 8M3 22v-6h6M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
           <span>새로고침</span>
         </button>
-        <span class="counter" id="counter" aria-live="polite">01 / 20</span>
+        <span class="counter" id="counter" aria-live="polite">01 / 10</span>
       </div>
     </header>
 
-    <div class="part-switcher" role="tablist" aria-label="Quick jump parts">
-      <button class="part-tab is-active" id="tab-part-1" type="button" role="tab" aria-selected="true" lang="ko">Part 1 (01 ~ 10)</button>
-      <button class="part-tab" id="tab-part-2" type="button" role="tab" aria-selected="false" lang="ko">Part 2 (11 ~ 20)</button>
-    </div>
-
     <div class="progress-track">
-      <progress id="progress" value="1" max="20" aria-label="Word progress">1 of 20</progress>
+      <progress id="progress" value="1" max="10" aria-label="Word progress">1 of 10</progress>
     </div>
 
     <section class="word-panel" aria-live="polite">
       <div class="scene" id="scene" role="img" aria-label="Vocabulary illustration"></div>
       <div class="word-copy">
         <div class="word-meta">
-          <h2 id="word">believe</h2>
-          <span class="part" id="part">verb</span>
-          <button class="pronounce-button" id="pronounce-button" type="button" aria-label="Hear pronunciation for believe" title="Hear pronunciation">
+          <h2 id="word">fresh</h2>
+          <span class="part" id="part">adjective</span>
+          <button class="pronounce-button" id="pronounce-button" type="button" aria-label="Hear pronunciation for fresh" title="Hear pronunciation">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
           </button>
         </div>
@@ -436,192 +403,100 @@
   <script>
     const words = [
       {
-            "word": "believe",
-            "part": "verb",
-            "book": "to see something as true",
-            "simple": "To believe means to feel sure in your heart that something is real and true.",
-            "example": "I don't believe in aliens, because I've not seen one!",
-            "forms": "I believe (present tense)\nhe believes (3rd person)\nI am believing (present/past progressive)\nI believed (past tense)",
-            "image": "A child by a Christmas tree holding hands over heart believing Santa is real"
-      },
-      {
-            "word": "brave",
+            "word": "fresh",
             "part": "adjective",
-            "book": "being strong and not afraid",
-            "simple": "Brave means having courage and standing strong without being scared or running away.",
-            "example": "The girl was very brave and wasn't scared of the wolf.",
-            "forms": "brave (base)\nbraver (comparative)\nbravest (superlative)",
-            "image": "A courageous girl fearlessly protecting a puppy from a fierce wolf"
+            "book": "new, not old; young; just picked or made",
+            "simple": "Fresh means brand-new, cool, crisp, or just picked from the tree—not old or stale!",
+            "example": "After a long, hot day of hiking, the fresh breeze at the mountaintop was a welcome relief.",
+            "forms": "fresh (base)\nfresher (comparative)\nfreshest (superlative)",
+            "image": "A glossy newly picked red apple with dewdrops and crisp green leaves contrasted beside a wrinkled old apple"
       },
       {
-            "word": "circus",
-            "part": "noun",
-            "book": "a group of clowns, acrobats and animals that perform funny shows",
-            "simple": "A circus is a fun show in a big tent with clowns, acrobats, and performers.",
-            "example": "I hate circuses because they always have scary clowns.",
-            "forms": "circus (singular)\ncircuses (plural)",
-            "image": "A colorful circus tent with a friendly clown"
-      },
-      {
-            "word": "coast",
-            "part": "noun",
-            "book": "the land next to or close to the sea",
-            "simple": "The coast is the sandy or rocky edge of land right next to the ocean waves.",
-            "example": "I love walking along the coast in Busan, the sound of waves relaxes me.",
-            "forms": "coast (singular)\ncoasts (plural)",
-            "image": "A smiling person walking along a sunny curved seaside coast right next to rolling blue ocean waves"
-      },
-      {
-            "word": "crash",
+            "word": "compare",
             "part": "verb",
-            "book": "to hit into something hard",
-            "simple": "To crash means to bump or smash hard into something with a loud hit.",
-            "example": "The old lady crashed her car into the bridge, because of ice on the road.",
-            "forms": "I crash (present tense)\nhe crashes (3rd person)\nI am crashing (present/past progressive)\nI crashed (past tense)",
-            "image": "A toy bumper car gently bumping a cushion"
+            "book": "to show what is the same or different about two things",
+            "simple": "To compare means to look closely at two things side by side to see how they are alike or different.",
+            "example": "She decided to compare the prices of different laptops before buying one.",
+            "forms": "I compare (present tense)\nhe compares (3rd person)\nI am comparing (present/past progressive)\nI compared (past tense)",
+            "image": "A girl looking thoughtfully back and forth comparing two different laptops placed side by side"
       },
       {
-            "word": "furious",
+            "word": "blood",
+            "part": "noun",
+            "book": "the red liquid inside animals",
+            "simple": "Blood is the red liquid flowing inside people and animals that keeps our bodies alive and healthy.",
+            "example": "The nurse carefully drew blood from the patient's arm, to test for disease.",
+            "forms": "blood (uncountable noun - no plural)",
+            "image": "A friendly nurse holding a small clear test tube of red liquid beside a red drop icon and stethoscope"
+      },
+      {
+            "word": "rattle",
+            "part": "verb",
+            "book": "to make short clicking or banging sounds",
+            "simple": "To rattle means to shake back and forth quickly making rapid clicking or clattering sounds.",
+            "example": "The door rattled and banged in the wind, over and over again.",
+            "forms": "they rattle (present tense)\nit rattles (3rd person)\nit is rattling (present/past progressive)\nit rattled (past tense)",
+            "image": "A wooden door shaking rapidly in strong wind with vibration lines and clicking sound-wave arcs"
+      },
+      {
+            "word": "frozen",
             "part": "adjective",
-            "book": "extremely angry",
-            "simple": "Furious means super, extraordinarily angry, so angry that you feel like steam is coming out of your ears!",
-            "example": "Jamie was furious when his sister broke his phone. I'd never seen him so angry.",
-            "forms": "furious (base)\nmore furious (comparative)\nmost furious (superlative)",
-            "image": "A child with an exaggerated furious face, red cheeks, and steam from ears because a toy broke"
+            "book": "turned to ice",
+            "simple": "Frozen means so freezing cold that liquid has turned completely hard into solid ice.",
+            "example": "The water became frozen after being left in the freezer overnight.",
+            "forms": "frozen (adjective - from verb freeze)",
+            "image": "A clear glass of water turned completely into a solid sparkling blue ice block with icicles inside a frosty freezer"
       },
       {
-            "word": "greedy",
+            "word": "echo",
+            "part": "verb",
+            "book": "when a sound bounces and repeats itself",
+            "simple": "To echo means for a voice or sound to hit a wall or cave and bounce back so you hear it repeat!",
+            "example": "Our voices echoed as we shouted in the huge cave, \"Hello... Hello...\"",
+            "forms": "they echo (present tense)\nit echoes (3rd person)\nit is echoing (present/past progressive)\nit echoed (past tense)",
+            "image": "A child shouting inside a huge cave as golden sound waves bounce off the far wall and repeat back"
+      },
+      {
+            "word": "alone",
             "part": "adjective",
-            "book": "wanting too many things",
-            "simple": "Greedy describes someone who wants to keep all the treats and toys for themselves without sharing.",
-            "example": "Annie was not greedy. Even though she was hungry, she shared her snacks with her friends.",
-            "forms": "greedy (base)\ngreedier (comparative)\ngreediest (superlative)",
-            "image": "A greedy child clutching a huge pile of donuts and sweet snacks refusing to share"
+            "book": "without other people",
+            "simple": "Alone means being by yourself in a place with no other people around.",
+            "example": "She preferred to be alone in her room, where she could read and relax without any distractions.",
+            "forms": "alone (adjective - no plural or -er/-est)",
+            "image": "One single girl sitting peacefully alone reading a book in her quiet sunlit bedroom"
       },
       {
-            "word": "hut",
-            "part": "noun",
-            "book": "a small, simple house or shelter",
-            "simple": "A hut is a small, cozy shelter built simply out of wood or thatch.",
-            "example": "The witch lived in a small, wooden hut in the middle of the forest.",
-            "forms": "hut (singular)\nhuts (plural)",
-            "image": "A small rustic wooden log hut in a green forest with gentle smoke curling from its chimney"
-      },
-      {
-            "word": "improve",
-            "part": "verb",
-            "book": "to get better at something",
-            "simple": "To improve means to practice and grow better and better at doing something!",
-            "example": "I want to improve my reading skills, so I'm going to practice every night before bed.",
-            "forms": "I improve (present tense)\nhe improves (3rd person)\nI am improving (present/past progressive)\nI improved (past tense)",
-            "image": "A happy child reading a book with confidence next to a rising star progress chart"
-      },
-      {
-            "word": "jerk",
-            "part": "verb",
-            "book": "to grab and pull something suddenly",
-            "simple": "To jerk means to quickly grab and pull something with a sharp motion.",
-            "example": "The door was stuck, so I jerked it open.",
-            "forms": "I jerk (present tense)\nhe jerks (3rd person)\nI am jerking (present/past progressive)\nI jerked (past tense)",
-            "image": "A boy sharply pulling and jerking open a stuck door"
-      },
-      {
-            "word": "luck",
-            "part": "noun",
-            "book": "the things that happen to someone by chance",
-            "simple": "Luck is good or bad fortune that happens to you unexpectedly by chance!",
-            "example": "People say it's good luck when a bird poops on you!",
-            "forms": "luck (uncountable noun - no plural)",
-            "image": "A smiling child surrounded by lucky four-leaf clovers and golden sparkles as a little blue bird drops a funny white splash on their cap"
-      },
-      {
-            "word": "navigate",
-            "part": "verb",
-            "book": "to find your way",
-            "simple": "To navigate means to find your way and follow the correct path without getting lost.",
-            "example": "We couldn't navigate our way out of the maze. We were lost!",
-            "forms": "I navigate (present tense)\nhe navigates (3rd person)\nI am navigating (present/past progressive)\nI navigated (past tense)",
-            "image": "A young adventurer with a compass and map finding the path out of a maze"
-      },
-      {
-            "word": "pitch",
-            "part": "noun",
-            "book": "how high or low a musical note is",
-            "simple": "Pitch tells how high or how low a sound or musical note is, like a deep drum versus a high bird whistle.",
-            "example": "The singer hit a high pitch note that sounded incredibly beautiful.",
-            "forms": "pitch (singular)\npitches (plural)",
-            "image": "Musical notes climbing from a deep low blue note up to a sparkling high golden note as a singer hits a high pitch"
-      },
-      {
-            "word": "preen",
-            "part": "verb",
-            "book": "to clean feathers (used for birds)",
-            "simple": "To preen means for a bird to clean and smooth its feathers with its beak.",
-            "example": "The parrot preened its feathers with its beak.",
-            "forms": "they preen (present tense)\nit preens (3rd person)\nit is preening (present/past progressive)\nit preened (past tense)",
-            "image": "A colorful tropical parrot cleaning its feathers neatly with its beak"
-      },
-      {
-            "word": "radish",
-            "part": "noun",
-            "book": "a root vegetable",
-            "simple": "A radish is a crisp, crunchy, round root vegetable with leafy tops that grows under the soil.",
-            "example": "I don't like the taste of radish, it's kind of yucky!",
-            "forms": "radish (singular)\nradishes (plural)",
-            "image": "A fresh crisp round red radish root vegetable with vibrant green leafy tops from garden soil"
-      },
-      {
-            "word": "siren",
-            "part": "noun",
-            "book": "a loud warning sound made by an emergency vehicle",
-            "simple": "A siren is the loud wailing warning sound that police cars, ambulances, and fire trucks make to clear the road.",
-            "example": "We heard the loud siren of the fire truck rushing down the street.",
-            "forms": "siren (singular)\nsirens (plural)",
-            "image": "Close-up of a red fire truck roof with flashing red and blue lights and loud zigzag sound waves blasting from its siren"
-      },
-      {
-            "word": "spark",
-            "part": "noun",
-            "book": "a tiny, bright piece of fire or flash of light",
-            "simple": "A spark is a tiny glowing bit of fire or bright flash of light that pops and flies into the air.",
-            "example": "A bright spark flew up into the night air from the crackling campfire.",
-            "forms": "spark (singular)\nsparks (plural)",
-            "image": "Glowing golden-orange sparks popping and floating up into the night sky from a crackling campfire"
-      },
-      {
-            "word": "sturdy",
+            "word": "apex",
             "part": "adjective",
-            "book": "strongly and solidly built",
-            "simple": "Sturdy describes something built so strong and solid that it does not wobble or break easily.",
-            "example": "The new bridge over the river was strong and sturdy. It needed to carry lots of weight.",
-            "forms": "sturdy (base)\nsturdier (comparative)\nsturdiest (superlative)",
-            "image": "A giant heavy elephant stomping across a rock-solid stone bridge over a river with complete stability"
+            "book": "the top or highest part of something; the biggest and strongest",
+            "simple": "Apex describes being at the very tip-top peak—the highest, biggest, and strongest of all!",
+            "example": "The tiger is the apex predator of the jungle, and all other animals fear it.",
+            "forms": "apex (adjective - describes the top/highest level)",
+            "image": "A majestic tiger standing proudly at the very highest peak of a jungle cliff while smaller animals sit below"
       },
       {
-            "word": "tricky",
-            "part": "adjective",
-            "book": "hard to do",
-            "simple": "Tricky describes something clever, difficult, or challenging that takes careful thinking to solve.",
-            "example": "The puzzle was tricky, but she enjoyed the challenge. Difficult puzzles are fun!",
-            "forms": "tricky (base)\ntrickier (comparative)\ntrickiest (superlative)",
-            "image": "A determined girl with a sweat drop concentrating hard on a complicated 3D wooden labyrinth maze and tangled cords with a knotted thought cloud above"
+            "word": "chain",
+            "part": "noun",
+            "book": "a rope made of metal hoops",
+            "simple": "A chain is a strong line made of metal rings linked tightly together one after another.",
+            "example": "The criminal wore heavy, metal chains to stop him from escaping.",
+            "forms": "chain (singular)\nchains (plural)",
+            "image": "Close-up of a heavy silver-gray metal chain made of shiny oval interlocking iron hoops"
       },
       {
-            "word": "waste",
+            "word": "reach",
             "part": "verb",
-            "book": "to use too much of something",
-            "simple": "To waste means to throw away or use up too much of something valuable like food or water without needing it.",
-            "example": "It's important not to waste food if you want to help protect the environment.",
-            "forms": "I waste (present tense)\nhe wastes (3rd person)\nI am wasting (present/past progressive)\nI wasted (past tense)",
-            "image": "Good untouched food being scraped into an overflowing trash bin next to a running faucet"
+            "book": "to stretch out high",
+            "simple": "To reach means to stretch your arm out far or high up to touch or grab something.",
+            "example": "I had to stand on my tiptoes to reach the jars on the high shelf. It was almost too high up!",
+            "forms": "I reach (present tense)\nhe reaches (3rd person)\nI am reaching (present/past progressive)\nI reached (past tense)",
+            "image": "A child standing high on tiptoes stretching their arm straight up toward a jar on a high kitchen shelf"
       }
     ];
 
     const urlParams = new URLSearchParams(window.location.search);
-    const cacheKey = urlParams.get("v") || "20261216_r20f";
+    const cacheKey = urlParams.get("v") || "20261219_u411";
 
-    const tabPart1 = document.getElementById("tab-part-1");
-    const tabPart2 = document.getElementById("tab-part-2");
     const scene = document.getElementById("scene");
     const wordElement = document.getElementById("word");
     const partElement = document.getElementById("part");
@@ -637,14 +512,12 @@
     const nextButton = document.getElementById("next-button");
     const counter = document.getElementById("counter");
     const progress = document.getElementById("progress");
-    let currentIndex = urlParams.get("part") === "2" ? 10 : 0;
+    let currentIndex = 0;
 
     function showWord() {
       const item = words[currentIndex];
-      const sheetNum = currentIndex < 10 ? 1 : 2;
-      const localIndex = currentIndex % 10;
-      const column = localIndex % 5;
-      const row = Math.floor(localIndex / 5);
+      const column = currentIndex % 5;
+      const row = Math.floor(currentIndex / 5);
 
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
       wordElement.textContent = item.word;
@@ -652,7 +525,7 @@
       pronounceButton.setAttribute("aria-label", `Hear pronunciation for ${item.word}`);
       meaningPronounceButton.setAttribute("aria-label", `Hear meaning: ${item.book}`);
       scene.setAttribute("aria-label", item.image);
-      scene.style.backgroundImage = `url("images/review_dec16_${sheetNum}.png?v=${cacheKey}")`;
+      scene.style.backgroundImage = `url("images/Gemini_Generated_Image_ubono3ubono3ubon.png?v=${cacheKey}")`;
       scene.style.backgroundPosition = `${column * 25}% ${row * 100}%`;
       document.getElementById("book-meaning").textContent = item.book;
       simpleAnswer.textContent = item.simple;
@@ -663,21 +536,7 @@
       progress.value = currentIndex + 1;
       previousButton.disabled = currentIndex === 0;
       nextButton.disabled = currentIndex === words.length - 1;
-      tabPart1.classList.toggle("is-active", sheetNum === 1);
-      tabPart1.setAttribute("aria-selected", String(sheetNum === 1));
-      tabPart2.classList.toggle("is-active", sheetNum === 2);
-      tabPart2.setAttribute("aria-selected", String(sheetNum === 2));
     }
-
-    tabPart1.addEventListener("click", () => {
-      currentIndex = 0;
-      showWord();
-    });
-
-    tabPart2.addEventListener("click", () => {
-      currentIndex = 10;
-      showWord();
-    });
 
     function speakText(text) {
       if (!("speechSynthesis" in window)) return;

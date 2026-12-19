@@ -43,3 +43,4 @@ Worksheet photos named `IMG_*.JPG`, `IMG_*.jpg`, or `IMG_*.jpeg` directly inside
 - **Friday Review Test (10 Words)**: hurt, liar, attach, in tears, furious, heap, group, waste, complete, tricky
 - **Unit 4-10**: canary, pitch, evolve, perfectly, fin, stocky, blubber, risk, fuel, pirate
 - **Review Test (20 Words)**: believe, brave, circus, coast, crash, furious, greedy, hut, improve, jerk, luck, navigate, pitch, preen, radish, siren, spark, sturdy, tricky, waste
+- **Unit 4-11**: fresh, compare, blood, rattle, frozen, echo, alone, apex, chain, reach
